@@ -1,0 +1,24 @@
+# === SABSE ZAROORI: secrets kabhi upload mat karo ===
+.env
+ 
+# === Virtual environment (bahut heavy, upload karne ki zaroorat nahi) ===
+venv/
+.venv/
+env/
+ 
+# === Python ka temporary kachra ===
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+ 
+# === Gradio ke temporary/cache files ===
+.gradio/
+flagged/
+ 
+# === Editor/OS ke junk files ===
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+ 
