@@ -1,4 +1,4 @@
-# 🧉 Finance Chacha
+# 🧉 Finance 101
  
 A simple fintech AI app that explains any finance term in the simplest possible
 way — like a patient teacher explaining to a complete beginner.

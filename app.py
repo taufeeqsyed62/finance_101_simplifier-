@@ -26,14 +26,14 @@ def explain(term, level):
 # ---------------------------------------------------------------------------
 # UI banao — Gradio "Blocks" se (jaise Lego blocks jodkar screen banana).
 # ---------------------------------------------------------------------------
-with gr.Blocks(title="Finance Chacha 🧉", theme=gr.themes.Soft()) as app:
+with gr.Blocks(title="Finance 101 🧉", theme=gr.themes.Soft()) as app:
  
     # --- Heading ---
     gr.Markdown(
         """
-        # 🧉 Finance Chacha
+        # 🧉 Finance 101
         Koi bhi finance term daalo, apna level chuno, aur ekdum simple bhasha
-        mein samjho — jaise chai-tapri pe gyaani chacha samjhate hain.
+        mein samjho — jaise chai-tapri pe gyaani 101 samjhate hain.
         """
     )
  
